@@ -1,0 +1,104 @@
+---
+title: "Verify Someone's Identity 🪪"
+description: "Every Keet profile has a public key. Find your own key, view another person's key, and compare keys to confirm that you're talking to the right person."
+docType: faq
+schemaType: TechArticle
+---
+
+## What is a public key?
+
+Every Keet profile has a **public key**. It's a long string of letters and numbers that belongs to one profile only. Unlike a display name or an avatar, it can't be changed or faked. Keet also uses the key to create each profile's [Keet Identicon](/installation-and-setup/keet-identicon).
+
+You can use a public key to check that the person you're messaging is who they say they are. This helps when someone changes their name to look like a person you trust.
+
+Keet shows a public key as groups of four characters, for example `uid8 cpw6 odao`. Keet also shows the profile's Identicon next to it, so you can recognize a person at a glance.
+
+<Callout type="info">
+Sharing your public key is safe. It identifies your profile, but it doesn't give anyone access to it. Never share your recovery phrase.
+</Callout>
+
+## How do I find my own public key?
+
+<Tabs items={["Desktop", "Mobile"]}>
+<Tab value="Desktop">
+
+1. Select **Profile** in the left navigation.
+2. Select the info icon (**i**) at the top of the **Profile** panel.
+
+   ![The info icon at the top of the Profile panel opens My identity.](/images/security-and-privacy/verify-identity/desktop/my-identity.png "Verify Someone's Identity 🪪 · Desktop")
+
+**My identity** shows your Identicon and your public key. Select **Copy** to copy the key, or select **Done** to close the window.
+
+</Tab>
+<Tab value="Mobile">
+
+1. Tap **Profile** at the bottom of the screen.
+2. Tap the info icon (**i**) next to **Edit**.
+
+   ![My Identity shows your Identicon and your public key.](/images/security-and-privacy/verify-identity/mobile/my-identity.png "Verify Someone's Identity 🪪 · Mobile")
+
+**My Identity** shows your Identicon and your public key. Tap **Copy** to copy the key, or tap **Done** to close the window.
+
+</Tab>
+</Tabs>
+
+## How do I see someone else's public key?
+
+1. Open the person's profile, for example from a group's member list or from your [Contacts](/file-sharing-and-messages/contact-book).
+2. Select **About this user**.
+
+<Tabs items={["Desktop", "Mobile"]}>
+<Tab value="Desktop">
+
+![On a user's profile, select About this user.](/images/security-and-privacy/verify-identity/desktop/about-this-user.png "Verify Someone's Identity 🪪 · Desktop")
+
+**Verify user identity** shows their Identicon and public key. Select **Copy** to copy the key.
+
+![Verify user identity shows the person's Identicon and public key.](/images/security-and-privacy/verify-identity/desktop/verify-user-identity.png "Verify Someone's Identity 🪪 · Desktop")
+
+</Tab>
+<Tab value="Mobile">
+
+**Verify user identity** shows their Identicon and public key. Tap **Copy** to copy the key.
+
+![Verify user identity shows the person's Identicon and public key.](/images/security-and-privacy/verify-identity/mobile/verify-user-identity.png "Verify Someone's Identity 🪪 · Mobile")
+
+</Tab>
+</Tabs>
+
+You don't need to have the person in your Contact Book to see their public key.
+
+## How do I check that I'm talking to the right person?
+
+Compare the public key that Keet shows you with the one the person sees on their own device. Reach the person in a different way than the chat you want to check, for example a phone call or a meeting in person:
+
+1. Open the person's **Verify user identity** window, as described above.
+2. Ask the person to open **My identity** (or **My Identity** on mobile) on their device.
+3. Compare the two keys, one group of four characters at a time.
+
+If every group matches, you're talking to the person who owns that profile. If any group is different, don't trust the profile. It may belong to someone else, so don't share anything private with them.
+
+<Callout type="warn">
+Don't compare keys through the same chat you're trying to verify. If someone is impersonating the person, they can reply with a key that looks right.
+</Callout>
+
+## Why can't I see a member's public key in some groups?
+
+An admin can hide the member list in a group. See [Show member list](/keet-groups/group-moderation#show-member-list). In that group, only admins and moderators can open a member's **About this user** window and see their public key. Regular members don't see the option.
+
+<Tabs items={["Desktop", "Mobile"]}>
+<Tab value="Desktop">
+
+![In a group with a hidden member list, a regular member's view of a profile has no About this user option.](/images/security-and-privacy/verify-identity/desktop/hidden-member-list.png "Verify Someone's Identity 🪪 · Desktop")
+
+</Tab>
+<Tab value="Mobile">
+
+![In a group with a hidden member list, a regular member's view of a profile has no About this user option.](/images/security-and-privacy/verify-identity/mobile/hidden-member-list.png "Verify Someone's Identity 🪪 · Mobile")
+
+</Tab>
+</Tabs>
+
+<Callout type="info">
+If you are experiencing further issues, please [submit a bug report](/technical-support-and-troubleshooting/submit-a-report) to the '**Bug Bandits**' group and our team will look into it.
+</Callout>

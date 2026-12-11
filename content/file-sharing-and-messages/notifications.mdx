@@ -1,6 +1,6 @@
 ---
 title: "Notifications 🔔"
-description: "Go to 'Profile' / 'Notifications' to choose which messages notify you, pick a sound for each type, hide message previews, and set your call ringtone."
+description: "Go to 'Profile' / 'Notifications' to choose which messages and invites notify you, pick a sound for each type, hide message previews, and set your call ringtone."
 docType: faq
 schemaType: TechArticle
 ---
@@ -10,16 +10,16 @@ schemaType: TechArticle
 <Tabs items={["Desktop", "Mobile"]}>
 <Tab value="Desktop">
 
-Click your avatar to open '**Profile**' and select '**Notifications and sounds**':
+Select '**Profile**' in the left navigation, and then select '**Notifications and sounds**':
 
-![Notifications and sounds has separate settings for direct and group messages, your call ringtone, and in-app banners.](/images/file-sharing-and-messages/notifications/desktop/notifications-and-sounds.png "Notifications 🔔 · Desktop")
+![Notifications and sounds has separate settings for direct messages, group messages, new invites, your call ringtone, and in-app banners.](/images/file-sharing-and-messages/notifications/desktop/notifications-and-sounds.png "Notifications 🔔 · Desktop")
 
 </Tab>
 <Tab value="Mobile">
 
 Go to '**Profile**' and tap '**Notifications**':
 
-![Notifications has separate settings for direct and group messages, your call ringtone, and in-app notifications.](/images/file-sharing-and-messages/notifications/mobile/notifications.png "Notifications 🔔 · Mobile")
+![Notifications has separate settings for DMs, group chats, new invites, your call ringtone, and in-app notifications.](/images/file-sharing-and-messages/notifications/mobile/notifications.png "Notifications 🔔 · Mobile")
 
 </Tab>
 </Tabs>
@@ -27,7 +27,7 @@ Go to '**Profile**' and tap '**Notifications**':
 The screen is split into these sections:
 
 * '**Snooze all notifications**' - pause every alert for a set time. See [Snooze Notifications](/file-sharing-and-messages/snooze-notifications).
-* '**Message notifications**' - separate settings for '**Direct messages**' and '**Group messages**'. Each row shows whether it's '**On**' or '**Off**'. On desktop, '**Group messages**' can also show '**Mentions only**'.
+* '**Message notifications**' - separate settings for '**Direct messages**', '**Group messages**', and '**New invites**'. Each row shows whether it's '**On**' or '**Off**'. On desktop, '**Group messages**' can also show '**Mentions only**'. On mobile, the rows are named '**DM**', '**Group chat**', and '**New invites**'.
 * '**Calls**' - choose your call '**Ringtone**'.
 * '**In-app notifications**' - control what happens while Keet is open. On desktop, you can turn '**In-app banners**' on or off. On mobile, you can turn '**In-app banners**', '**In-app vibrate**', and '**In-app sounds**' (sounds when you send and receive messages in chats) on or off independently.
 
@@ -58,8 +58,58 @@ Select '**Direct messages**' or '**Group messages**'. Each has its own page, so 
 </Tabs>
 
 <Callout type="info">
-Reactions and new requests don't have their own notification settings yet.
+Reactions don't have their own notification settings yet.
 </Callout>
+
+## How do I choose which invites notify me?
+
+An invite is a DM request from someone who wants to chat with you, or an invitation to join a room. '**New invites**' controls the notifications for both. It's separate from '**Direct messages**' and '**Group messages**', so you can silence your messages and still hear about invites, or the other way around.
+
+Select '**New invites**'. The page has these settings:
+
+* '**Show notifications**' - turn invite notifications on or off.
+* '**Notify me about**' - choose '**All invites**', '**DM invites only**', or '**Room invites only**'.
+* '**Notification sound**' - pick the sound for invites. Select a sound to hear it, or choose '**Silent**' for none.
+
+Invites don't have a message preview, because there's no message to preview.
+
+<Tabs items={["Desktop", "Mobile"]}>
+<Tab value="Desktop">
+
+![New invites has Show notifications, Notify me about, and Notification sound.](/images/file-sharing-and-messages/notifications/desktop/new-invites-settings.png "Notifications 🔔 · Desktop")
+
+![On New invites, Notify me about lets you choose All invites, DM invites only, or Room invites only.](/images/file-sharing-and-messages/notifications/desktop/new-invites-notify-me-about-menu.png "Notifications 🔔 · Desktop")
+
+</Tab>
+<Tab value="Mobile">
+
+![New invites has Show notifications, Notify me about, and Notification sound.](/images/file-sharing-and-messages/notifications/mobile/new-invites-settings.png "Notifications 🔔 · Mobile")
+
+![On New invites, Notify me about lets you choose All invites, DM invites only, or Room invites only.](/images/file-sharing-and-messages/notifications/mobile/new-invites-notify-me-about-menu.png "Notifications 🔔 · Mobile")
+
+</Tab>
+</Tabs>
+
+### What does an invite notification look like?
+
+While Keet is open, a banner tells you who invited you, for example '**Alice invited you to Movie Night.**' For a DM request, it says '**Alice sent you a message request.**' Select '**Review**' on the banner to open the invite. If Keet is in the background, you get a notification from your device instead.
+
+<Tabs items={["Desktop", "Mobile"]}>
+<Tab value="Desktop">
+
+![A banner says who invited you to a room and has a Review button.](/images/file-sharing-and-messages/notifications/desktop/new-invite-banner.png "Notifications 🔔 · Desktop")
+
+</Tab>
+<Tab value="Mobile">
+
+![A banner says who invited you to a room and has a Review button.](/images/file-sharing-and-messages/notifications/mobile/new-invite-banner.png "Notifications 🔔 · Mobile")
+
+</Tab>
+</Tabs>
+
+These settings change only the notification. The invite always appears in your chat list, so you can review it later.
+
+While '**Snooze all notifications**' is on, Keet doesn't notify you about invites. If you turn off '**Show notifications**' or snooze notifications, Keet doesn't notify you later about invites that arrived in the meantime.
 
 ### How do these settings affect push notifications on mobile?
 
@@ -134,7 +184,11 @@ Only the notification for that chat is cleared. Notifications from your other ch
 
 ## What does the unread badge count?
 
-The badge on the Keet app icon counts your chats with unread messages. Once you read a chat, it stops counting.
+The badge on the Keet app icon counts your chats with unread messages. Once you read a chat, it stops counting. It counts chats, not messages: a chat with two unread messages adds one to the badge.
+
+On mobile, the **Chats** tab at the bottom of the screen shows the same count. It shows **99+** when more than 99 chats are unread, and it disappears when you have none.
+
+![The Chats tab shows a badge with the number of unread chats.](/images/file-sharing-and-messages/notifications/mobile/chats-unread-badge.png "Notifications 🔔 · Mobile")
 
 A chat doesn't count while:
 
@@ -145,7 +199,7 @@ When you unmute a chat, or a snooze ends or is turned off, a chat that's still u
 
 ## Why am I not receiving notifications?
 
-* Check that '**Show notifications**' is on for '**Direct messages**' and '**Group messages**', and that '**Group messages**' isn't set to '**Mentions only**' if you want every message.
+* Check that '**Show notifications**' is on for '**Direct messages**', '**Group messages**', and '**New invites**', and that '**Group messages**' isn't set to '**Mentions only**' if you want every message.
 * Check that '**Snooze all notifications**' is off and that the chat isn't [muted](/file-sharing-and-messages/mute-a-chat).
 * Check that notifications from Keet are enabled on your device and that your internet connection is stable.
 * Re-enable the notification for Keet in '**System**' / '**Settings**' / '**Apps**' / '**Keet**' / '**Notifications**' by toggling '**Allow notifications**' off and on again.

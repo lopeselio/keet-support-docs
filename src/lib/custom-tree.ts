@@ -25,6 +25,7 @@ export const customTree: Node[] = [
       { type: 'page', name: 'App Permissions', url: '/installation-and-setup/app-permissions' },
       { type: 'page', name: 'Link Devices', url: '/installation-and-setup/link-devices' },
       { type: 'page', name: 'Keet Username', url: '/installation-and-setup/keet-username' },
+      { type: 'page', name: 'Keet Identicon', url: '/installation-and-setup/keet-identicon' },
       { type: 'page', name: 'Moving to the New Android APK Build', url: '/installation-and-setup/android-apk-migration' },
     ],
   },
@@ -71,6 +72,7 @@ export const customTree: Node[] = [
         name: 'Sharing Files and Media 🗃️',
         url: '/file-sharing-and-messages/sharing-files-and-media',
       },
+      { type: 'page', name: 'Voice Messages 🎤', url: '/file-sharing-and-messages/voice-messages' },
       {
         type: 'page',
         name: 'Convert Incompatible Videos 🎞️',
@@ -154,6 +156,7 @@ export const customTree: Node[] = [
       { type: 'page', name: 'Blind Peering 🔒', url: '/security-and-privacy/blind-peering' },
       { type: 'page', name: 'Private Mode 🙈', url: '/security-and-privacy/private-mode' },
       { type: 'page', name: 'Blocked Members 🚫', url: '/security-and-privacy/blocked-members' },
+      { type: 'page', name: "Verify Someone's Identity 🪪", url: '/security-and-privacy/verify-identity' },
     ],
   },
   {

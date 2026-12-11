@@ -1,6 +1,6 @@
 ---
 title: "Contact Book 📓"
-description: "Save people to your private Contact Book, search your contacts, give them aliases that only you can see, and remove them."
+description: "Save people to your private Contact Book from the Contacts tab, search your contacts, give them aliases that only you can see, check their public key, and remove them."
 docType: faq
 schemaType: TechArticle
 ---
@@ -15,6 +15,7 @@ You can:
 
 * [Save people as contacts](#add-a-contact)
 * [Search your contacts](#search-contacts) and [remove them](#remove-a-contact)
+* [Open a contact's profile](#open-a-contacts-profile) to message them, call them, or [check their public key](/security-and-privacy/verify-identity)
 * [Give a contact an alias](#give-a-contact-an-alias) that only you can see
 * [Add a private note](/file-sharing-and-messages/private-notes) to a contact that only you can see
 * [Share contacts](/file-sharing-and-messages/share-contacts) in a DM or a group chat
@@ -23,17 +24,42 @@ You can:
 
 Your contacts are stored on your device.
 
-To see your contacts, open **Profile** > **Contacts**.
+To see your contacts, open the **Contacts** tab. On desktop, select **Contacts** in the left navigation. On mobile, tap **Contacts** at the bottom of the screen. The tab sits between **Chats** and **Profile**.
 
 <Tabs items={["Desktop", "Mobile"]}>
 <Tab value="Desktop">
 
-![The Contacts panel with a search field, Find people nearby, and the saved contacts.](/images/file-sharing-and-messages/contact-book/desktop/contacts-list.png "Contact Book 📓 · Desktop")
+![The Contacts tab with a search field, Find people nearby, and the saved contacts.](/images/file-sharing-and-messages/contact-book/desktop/contacts-list.png "Contact Book 📓 · Desktop")
 
 </Tab>
 <Tab value="Mobile">
 
-![The Contacts screen with a search field, Find people nearby, and the saved contacts.](/images/file-sharing-and-messages/contact-book/mobile/contacts-list.png "Contact Book 📓 · Mobile")
+![The Contacts tab with a search field, Find people nearby, and the saved contacts.](/images/file-sharing-and-messages/contact-book/mobile/contacts-list.png "Contact Book 📓 · Mobile")
+
+</Tab>
+</Tabs>
+
+## Open a contact's profile
+
+Select a contact in the list to open their profile. On desktop, the profile opens next to the list. On mobile, it opens on its own screen.
+
+From a contact's profile, you can:
+
+* Select **Message** to chat with them. On mobile, you can also select **Call** if you already have a chat with them.
+* Set an **Alias** and a **Note**.
+* Select **Delete contact** to remove them.
+* Select **Share contact** to send them to a chat.
+* Select **About this user** to see their public key. See [Verify Someone's Identity](/security-and-privacy/verify-identity).
+
+<Tabs items={["Desktop", "Mobile"]}>
+<Tab value="Desktop">
+
+![A contact's profile with Message, Alias, Note, Delete contact, Share contact, and About this user.](/images/file-sharing-and-messages/contact-book/desktop/contact-profile.png "Contact Book 📓 · Desktop")
+
+</Tab>
+<Tab value="Mobile">
+
+![A contact's profile with Message, Call, Alias, Note, Delete contact, Share contact, and About this user.](/images/file-sharing-and-messages/contact-book/mobile/contact-profile.png "Contact Book 📓 · Mobile")
 
 </Tab>
 </Tabs>
@@ -42,7 +68,7 @@ To see your contacts, open **Profile** > **Contacts**.
 
 ### From a profile
 
-1. Open the person's profile, for example from a group's member list or from search results.
+1. Open the person's profile, for example from a group's member list or from a chat.
 2. Select **Add contact**.
 
 <Tabs items={["Desktop", "Mobile"]}>
@@ -64,32 +90,38 @@ To see your contacts, open **Profile** > **Contacts**.
 
 The contact appears in your Contact Book right away.
 
-### From the Contact Book
+### From the Contacts tab
 
-1. Open **Profile** > **Contacts**.
-2. Select the add contact button at the top. If you don't have any contacts yet, you can also select **Add contact** under **No contacts yet.**
-3. In **New contact**, search for the person by username and add them from the results. On mobile, you can also tap **Add via QR code** and scan their profile QR code.
+1. Open the **Contacts** tab.
+2. Select the add contact button at the top. If you don't have any contacts yet, you can also select **Add contact** under **No contact yet.**
+3. Search for the person by username. On mobile, you can also tap **Scan QR code** and scan their profile QR code.
+4. Select **Add** next to the person in the results.
+5. Keet confirms that the person is added to your contact list. Select **Send a message** to start a chat with them, or select **Done** to close the window.
 
 <Tabs items={["Desktop", "Mobile"]}>
 <Tab value="Desktop">
 
-![An empty Contacts panel with Add contact and Find people nearby.](/images/file-sharing-and-messages/contact-book/desktop/no-contacts.png "Contact Book 📓 · Desktop")
+![An empty Contacts tab with Add contact and Find people nearby.](/images/file-sharing-and-messages/contact-book/desktop/no-contacts.png "Contact Book 📓 · Desktop")
 
-![The New contact window with the Search by username field.](/images/file-sharing-and-messages/contact-book/desktop/new-contact.png "Contact Book 📓 · Desktop")
+![The New contact window with a username search and a result with an Add button.](/images/file-sharing-and-messages/contact-book/desktop/new-contact.png "Contact Book 📓 · Desktop")
+
+![After you select Add, the result shows a Message button and Keet confirms the new contact.](/images/file-sharing-and-messages/contact-book/desktop/new-contact-added.png "Contact Book 📓 · Desktop")
 
 </Tab>
 <Tab value="Mobile">
 
-![An empty Contacts screen with Add contact and Find people nearby.](/images/file-sharing-and-messages/contact-book/mobile/no-contacts.png "Contact Book 📓 · Mobile")
+![An empty Contacts tab with Add contact and Find people nearby.](/images/file-sharing-and-messages/contact-book/mobile/no-contacts.png "Contact Book 📓 · Mobile")
 
-![The New contact sheet with the Search username field and Add via QR code.](/images/file-sharing-and-messages/contact-book/mobile/new-contact.png "Contact Book 📓 · Mobile")
+![The Add contact sheet with the Search username field and Scan QR code.](/images/file-sharing-and-messages/contact-book/mobile/new-contact.png "Contact Book 📓 · Mobile")
+
+![After you tap Add, the result shows a Message button and Keet confirms the new contact.](/images/file-sharing-and-messages/contact-book/mobile/new-contact-added.png "Contact Book 📓 · Mobile")
 
 </Tab>
 </Tabs>
 
 ## Search contacts
 
-Use **Search by name or username** at the top of **Contacts**. You can search by display name, username, or [alias](#give-a-contact-an-alias).
+Use **Search by name or username** at the top of the **Contacts** tab. You can search by display name, username, or [alias](#give-a-contact-an-alias).
 
 <Tabs items={["Desktop", "Mobile"]}>
 <Tab value="Desktop">
@@ -113,19 +145,21 @@ Only saved contacts can have an alias. If someone isn't in your Contact Book yet
 <Tabs items={["Desktop", "Mobile"]}>
 <Tab value="Desktop">
 
-1. Go to **Profile** > **Contacts**, open the three-dot menu next to the contact, and choose **Add remarks**:
+1. Open the **Contacts** tab, open the three-dot menu next to the contact, and choose **Add remarks**:
 
    ![Open the three-dot menu next to a contact and choose Add remarks.](/images/file-sharing-and-messages/contact-book/alias/desktop/contacts-menu-add-remarks.png "Contact Book 📓 · Desktop")
-2. Type a name in **Alias** (up to 22 characters) and select **Save**. The same window has a **Note** field for a [private note](/file-sharing-and-messages/private-notes).
+2. Type a name in **Alias** (up to 22 characters) and select **Save**. The same window has a **Note** field for a [private note](/file-sharing-and-messages/private-notes):
 
-You can also open the contact's profile, from the Contact Book or from a group's member list, and select **Alias**. Type the name, and then press **Enter** or go back to save it:
+   ![The Add remarks window has an Alias field, a Note field, and a Save button.](/images/file-sharing-and-messages/contact-book/alias/desktop/remarks-dialog.png "Contact Book 📓 · Desktop")
+
+You can also open the contact's profile, from the Contacts tab or from a group's member list, and select **Alias**. Type the name, and then press **Enter** or go back to save it:
 
 ![On the contact's profile, select Alias and type a custom name.](/images/file-sharing-and-messages/contact-book/alias/desktop/alias-field.png "Contact Book 📓 · Desktop")
 
 </Tab>
 <Tab value="Mobile">
 
-1. Go to **Profile** > **Contacts**, tap the three-dot menu next to the contact, and choose **Add remarks**:
+1. Open the **Contacts** tab, tap the three-dot menu next to the contact, and choose **Add remarks**:
 
    ![Tap the three-dot menu next to a contact and choose Add remarks.](/images/file-sharing-and-messages/contact-book/alias/mobile/contact-options-add-remarks.png "Contact Book 📓 · Mobile")
 2. Enter a name in **Alias** (up to 22 characters) and tap **Save**. The same sheet has a **Note** field for a [private note](/file-sharing-and-messages/private-notes):
@@ -163,19 +197,21 @@ Your alias becomes the contact's main name in places like:
 * Mentions, which appear as **@Alias**
 * Notifications that show the contact's name
 * The contact's profile
-* The Contact Book on desktop. On mobile, the Contact Book list shows the contact's public display name with your alias underneath.
+* The Contacts tab
 
 <Tabs items={["Desktop", "Mobile"]}>
 <Tab value="Desktop">
 
 ![In a group, messages from a contact with an alias show your alias as the sender name.](/images/file-sharing-and-messages/contact-book/alias/desktop/chat-with-alias.png "Contact Book 📓 · Desktop")
 
+![The Contacts tab shows the contact's alias as their name.](/images/file-sharing-and-messages/contact-book/alias/desktop/contacts-list-with-alias.png "Contact Book 📓 · Desktop")
+
 </Tab>
 <Tab value="Mobile">
 
 ![In a group, messages from a contact with an alias show your alias as the sender name.](/images/file-sharing-and-messages/contact-book/alias/mobile/chat-with-alias.png "Contact Book 📓 · Mobile")
 
-![On mobile, the Contact Book list shows the public display name with your alias underneath.](/images/file-sharing-and-messages/contact-book/alias/mobile/contacts-list-with-alias.png "Contact Book 📓 · Mobile")
+![The Contacts tab shows the contact's alias as their name.](/images/file-sharing-and-messages/contact-book/alias/mobile/contacts-list-with-alias.png "Contact Book 📓 · Mobile")
 
 </Tab>
 </Tabs>
@@ -194,13 +230,15 @@ The **Alias** option isn't available while a contact is blocked. The [Blocked me
 
 ## Remove a contact
 
-1. Go to **Profile** > **Contacts**.
+1. Open the **Contacts** tab.
 2. Open the three-dot menu next to the contact, and choose **Delete contact**. You can also select **Delete contact** on the contact's profile.
+
+   The menu always shows **View profile**, **Add remarks**, and **Delete contact**. If you already have a chat with the contact, it also shows **Send message** and **Call**.
 
    <Tabs items={["Desktop", "Mobile"]}>
    <Tab value="Desktop">
 
-   ![The contact menu with View Profile, Add remarks, and Delete contact.](/images/file-sharing-and-messages/contact-book/desktop/contact-menu.png "Contact Book 📓 · Desktop")
+   ![The contact menu with View Profile, Send message, Call, Add remarks, and Delete contact.](/images/file-sharing-and-messages/contact-book/desktop/contact-menu.png "Contact Book 📓 · Desktop")
 
    </Tab>
    <Tab value="Mobile">
@@ -224,6 +262,10 @@ The **Alias** option isn't available while a contact is blocked. The [Blocked me
 
    </Tab>
    </Tabs>
+
+<Callout type="warn">
+On mobile, **Delete contact** on a contact's profile removes the contact right away, without asking you to confirm. To get a confirmation first, use the three-dot menu in the Contacts tab.
+</Callout>
 
 Contacts and DM chats are separate lists:
 
