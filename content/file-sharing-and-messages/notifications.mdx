@@ -27,7 +27,7 @@ Go to '**Profile**' and tap '**Notifications**':
 The screen is split into these sections:
 
 * '**Snooze all notifications**' - pause every alert for a set time. See [Snooze Notifications](/file-sharing-and-messages/snooze-notifications).
-* '**Message notifications**' - separate settings for '**Direct messages**', '**Group messages**', and '**New invites**'. Each row shows whether it's '**On**' or '**Off**'. On desktop, '**Group messages**' can also show '**Mentions only**'. On mobile, the rows are named '**DM**', '**Group chat**', and '**New invites**'.
+* '**Message notifications**' - separate settings for '**Direct messages**', '**Group messages**', and '**New invites**'. Each row shows whether it's '**On**' or '**Off**'. On desktop, '**Group messages**' can also show '**Mentions only**'. '**New invites**' can also show '**DM invites only**' or '**Room invites only**'. On mobile, the rows are named '**DM**', '**Group chat**', and '**New invites**'.
 * '**Calls**' - choose your call '**Ringtone**'.
 * '**In-app notifications**' - control what happens while Keet is open. On desktop, you can turn '**In-app banners**' on or off. On mobile, you can turn '**In-app banners**', '**In-app vibrate**', and '**In-app sounds**' (sounds when you send and receive messages in chats) on or off independently.
 
@@ -92,7 +92,7 @@ Invites don't have a message preview, because there's no message to preview.
 
 ### What does an invite notification look like?
 
-While Keet is open, a banner tells you who invited you, for example '**Alice invited you to Movie Night.**' For a DM request, it says '**Alice sent you a message request.**' Select '**Review**' on the banner to open the invite. If Keet is in the background, you get a notification from your device instead.
+While Keet is open, a banner tells you who invited you, for example '**Alice invited you to Movie Night.**' on desktop, or '**Alice invited you to join Movie Night.**' on mobile. For a DM request, it says '**Alice sent you a message request.**' Select '**Review**' on the banner to open the invite. On desktop, if Keet is open in the background, you get a notification from your computer instead.
 
 <Tabs items={["Desktop", "Mobile"]}>
 <Tab value="Desktop">
@@ -107,9 +107,9 @@ While Keet is open, a banner tells you who invited you, for example '**Alice inv
 </Tab>
 </Tabs>
 
-These settings change only the notification. The invite always appears in your chat list, so you can review it later.
+These settings change only the notification. The invite always appears under '**Chat invite**' at the top of your chat list, so you can review it later.
 
-While '**Snooze all notifications**' is on, Keet doesn't notify you about invites. If you turn off '**Show notifications**' or snooze notifications, Keet doesn't notify you later about invites that arrived in the meantime.
+While '**Snooze all notifications**' is on, Keet doesn't notify you about invites. If you turn off '**Show notifications**' or snooze notifications, Keet doesn't notify you later about invites that arrived in the meantime. Keet also doesn't notify you about invites that arrived while it was closed. Check '**Chat invite**' in your chat list.
 
 ### How do these settings affect push notifications on mobile?
 
@@ -190,6 +190,7 @@ A chat doesn't count while:
 
 * it's [muted](/file-sharing-and-messages/mute-a-chat), until the mute ends if you chose a time
 * you've turned on '**Snooze all notifications**', which keeps all of your chats out of the count
+* '**Show notifications**' is off for that type of chat, in '**Direct messages**' or '**Group messages**'
 
 When you unmute a chat, or a snooze ends or is turned off, a chat that's still unread counts again.
 

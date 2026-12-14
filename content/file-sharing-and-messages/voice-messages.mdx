@@ -12,7 +12,7 @@ A voice message is a short audio recording that you send in a chat instead of ty
 Voice messages are available in Keet for desktop and in Keet on mobile.
 
 <Callout type="info">
-In a group, admins choose who can send files, media, and voice messages. See [Share files](/keet-groups/group-moderation#share-files).
+In a group, admins choose who can send files, media, and voice messages. See [Share files](/keet-groups/group-moderation#share-files). On mobile, if you aren't allowed to, holding the microphone button shows **Disabled by group admin**.
 </Callout>
 
 ## How do I record and send a voice message?
@@ -23,9 +23,11 @@ In a group, admins choose who can send files, media, and voice messages. See [Sh
 1. Open a chat.
 2. Select and hold the microphone button at the right end of the message field. Point to it to see **Hold to record**. Keet starts recording and shows a timer.
 
+   The microphone button appears when the message field is empty. It's hidden while you're in a call.
+
    ![While you hold the microphone button, the message field shows a red dot and a timer, and a lock appears above the button.](/images/file-sharing-and-messages/voice-messages/desktop/recording.png "Voice Messages 🎤 · Desktop")
 3. Choose what to do:
-   * **Release the button** to stop recording and review your message. See [Review a recording before you send it](#review-a-recording-before-you-send-it).
+   * **Release the button** to stop recording and review your message. See [Review a recording before you send it](#review-a-recording-before-you-send-it). If you release it in less than half a second, Keet discards the recording.
    * **Slide the button up to the lock** to keep recording without holding the button. See [Record without holding the button](#record-without-holding-the-button).
    * **Release outside the message field** to cancel. Keet discards the recording and doesn't send anything.
 
@@ -33,7 +35,9 @@ In a group, admins choose who can send files, media, and voice messages. See [Sh
 <Tab value="Mobile">
 
 1. Open a chat.
-2. Touch and hold the microphone button at the right end of the message field. Keet starts recording and shows a timer and **Slide to cancel**.
+2. Touch and hold the microphone button at the right end of the message field. Keet starts recording and shows a timer and **Slide to cancel**. If you only tap the button, Keet reminds you: **Hold to record, release to send**.
+
+   The microphone button appears when the message field is empty. It's hidden while you're replying to a message.
 
    ![While you hold the microphone button, the message field shows a timer and Slide to cancel, and a lock appears above the button.](/images/file-sharing-and-messages/voice-messages/mobile/recording.png "Voice Messages 🎤 · Mobile")
 3. Choose what to do:
@@ -45,7 +49,7 @@ In a group, admins choose who can send files, media, and voice messages. See [Sh
 </Tabs>
 
 <Callout type="info">
-Keet needs access to your microphone to record. If Keet can't record, check that your device has a working microphone and that Keet is allowed to use it. See [App Permissions](/installation-and-setup/app-permissions).
+Keet needs access to your microphone to record. The first time you hold the microphone button, Keet asks for microphone access instead of recording. Allow it, and then hold the button again. If Keet can't record, check that your device has a working microphone and that Keet is allowed to use it. See [App Permissions](/installation-and-setup/app-permissions).
 </Callout>
 
 ## Record without holding the button
@@ -55,7 +59,7 @@ For a longer message, slide the button up to the lock. Keet keeps recording afte
 <Tabs items={["Desktop", "Mobile"]}>
 <Tab value="Desktop">
 
-While the recording is locked, the message field shows **Cancel**. A pause button and a send button appear next to it:
+While the recording is locked, the message field shows **Cancel**, the send button replaces the microphone button, and a pause button appears above it:
 
 * Select **Cancel** to discard the recording.
 * Select the pause button to stop recording and review the message.
@@ -66,7 +70,7 @@ While the recording is locked, the message field shows **Cancel**. A pause butto
 </Tab>
 <Tab value="Mobile">
 
-While the recording is locked, the message field shows **Cancel**. A pause button and a send button appear next to it:
+While the recording is locked, the message field shows **Cancel**, the send button replaces the microphone button, and a pause button appears above it:
 
 * Tap **Cancel** to discard the recording.
 * Tap the pause button to stop recording and review the message.
@@ -111,7 +115,9 @@ A voice message appears in the chat as a bubble with a play button, a waveform, 
 <Tabs items={["Desktop", "Mobile"]}>
 <Tab value="Desktop">
 
-The bubble shows how much you've played and the total length, for example **0:00 / 0:11**.
+The bubble shows how much you've played and the total length, for example 0:00/0:11.
+
+When you play a voice message, a player also opens at the top of the chat. Select its speed button to change the playback speed. Each click moves up by 0.25x, from **0.5x** to **2x**, and then starts again at **0.5x**.
 
 ![A voice message in a chat shows a play button, a waveform, and the length of the message.](/images/file-sharing-and-messages/voice-messages/desktop/sent.png "Voice Messages 🎤 · Desktop")
 
@@ -127,7 +133,7 @@ The bubble also has a speed button. Tap it to change the playback speed. Each ta
 
 ## What else can I do with a voice message?
 
-* **Read it instead of listening.** On desktop, you can turn a voice message into text. See [Transcribe Audio Messages](/file-sharing-and-messages/transcribe-audio-messages).
+* **Get a transcript.** On desktop, Keet can transcribe a voice message. It posts the text to the chat as a reply, so everyone in the chat can read it. See [Transcribe Audio Messages](/file-sharing-and-messages/transcribe-audio-messages).
 * **Delete it.** You can delete a voice message that you sent, like any other message. See [Deleting Files and Messages](/file-sharing-and-messages/deleting-files-and-messages).
 
 <Callout type="info">

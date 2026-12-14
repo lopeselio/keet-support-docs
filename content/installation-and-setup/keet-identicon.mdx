@@ -15,7 +15,7 @@ Keet creates your Identicon from your profile's public key. This means:
 * **It doesn't change.** The same profile always gets the same Identicon, even if you change your name or username.
 * **You don't have to set it up.** Keet creates it for you.
 
-Your Identicon appears wherever Keet shows your avatar, such as your profile, chats, messages, member lists, and other people's Contacts.
+If you don't use a profile photo, your Identicon is your avatar everywhere in Keet, such as your profile, chats, messages, member lists, and other people's Contacts. Even if you use a photo, your Identicon appears next to your public key in **My identity** and **Verify user identity**.
 
 <Callout type="info">
 An Identicon helps people recognize you, but it isn't proof of who you are. To confirm that you're talking to the right person, compare their public key. See [Verify Someone's Identity](/security-and-privacy/verify-identity).
@@ -24,7 +24,7 @@ An Identicon helps people recognize you, but it isn't proof of who you are. To c
 ## Who gets a Keet Identicon?
 
 * **New profiles** get an Identicon when you create the profile. You don't need to do anything.
-* **Profiles without a profile photo** switch from the initials avatar to the Identicon automatically. On desktop, Keet shows [a tip](#what-are-the-tips-and-the-banner-i-see-on-desktop) the first time, so you know what changed.
+* **Profiles without a profile photo** switch from the initials avatar to the Identicon automatically. Keet shows [a tip](#what-are-the-tips-and-the-banner-about-the-identicon) the first time, so you know what changed.
 * **Profiles with a profile photo** keep their photo. Keet never replaces a photo on its own. You can [switch to the Identicon](#how-do-i-switch-to-my-keet-identicon) whenever you like.
 
 ## How do I switch to my Keet Identicon?
@@ -36,11 +36,11 @@ If you use a profile photo and want your Identicon instead:
 
 1. Select **Profile** in the left navigation.
 2. Select your avatar.
-3. Select **Use Keet Identicon**. Point to the **?** next to it to learn more.
+3. Select **Use Keet Identicon**.
 
 ![Select your avatar in Profile, and then select Use Keet Identicon.](/images/installation-and-setup/keet-identicon/desktop/avatar-menu.png "Keet Identicon · Desktop")
 
-If you already use your Identicon, **Use Keet Identicon** isn't available.
+If you already use your Identicon, **Use Keet Identicon** is grayed out.
 
 </Tab>
 <Tab value="Mobile">
@@ -56,7 +56,7 @@ If you already use your Identicon, **Use Keet Identicon** isn't available.
 </Tab>
 </Tabs>
 
-Keet switches your avatar right away.
+Keet switches your avatar right away. This removes your current profile photo, and Keet doesn't ask you to confirm. To use the photo again later, choose the image again.
 
 ## How do I switch back to a profile photo?
 
@@ -79,11 +79,14 @@ Choose a photo the same way you would to change any profile picture. Your Identi
 </Tab>
 </Tabs>
 
-## What are the tips and the banner I see on desktop?
+## What are the tips and the banner about the Identicon?
 
-On desktop, Keet tells you about the Identicon once. What you see depends on whether you have a profile photo. You can close the banner or a tip at any time. After you close it, Keet doesn't show it, or the tip that follows it, again.
+Keet tells you about the Identicon once. What you see depends on whether you have a profile photo. You can close the banner or a tip at any time. After you close it, Keet doesn't show it, or the tip that follows it, again.
 
-### If you have a profile photo
+<Tabs items={["Desktop", "Mobile"]}>
+<Tab value="Desktop">
+
+**If you have a profile photo:**
 
 1. A banner on your chat list says **Your unique avatar is here!** Select **Try it now** to open your profile. Keet doesn't change your photo until you choose **Use Keet Identicon**.
 
@@ -92,16 +95,32 @@ On desktop, Keet tells you about the Identicon once. What you see depends on whe
 
    ![In Profile, a tip under your photo suggests that you change your avatar to the Keet Identicon.](/images/installation-and-setup/keet-identicon/desktop/avatar-tip.png "Keet Identicon · Desktop")
 
-### If you don't have a profile photo
+**If you don't have a profile photo:**
 
-1. A tip next to **Profile** in the left navigation tells you to check out your Keet Identicon.
+1. A tip below **Profile** in the left navigation tells you to check out your Keet Identicon.
 
-   ![A tip next to Profile in the left navigation says that you have an avatar that's unique to you.](/images/installation-and-setup/keet-identicon/desktop/profile-tip.png "Keet Identicon · Desktop")
+   ![A tip below Profile in the left navigation says that you have an avatar that's unique to you.](/images/installation-and-setup/keet-identicon/desktop/profile-tip.png "Keet Identicon · Desktop")
 2. When you open **Profile**, a message explains that Keet changed your default avatar to the Keet Identicon because you don't have a profile photo yet.
 
    ![Keet explains that your default avatar is now the Keet Identicon.](/images/installation-and-setup/keet-identicon/desktop/default-avatar-tip.png "Keet Identicon · Desktop")
 
-New profiles don't see the banner or the tips.
+</Tab>
+<Tab value="Mobile">
+
+**If you have a profile photo:**
+
+1. A banner on your chat list says **Your unique avatar is here!** Tap **Try it now** to open your profile. Keet doesn't change your photo until you choose **Use Keet Identicon**.
+2. In **Profile**, a tip next to your profile picture says **Tap to change your avatar by using Keet Identicon.** Tap your profile picture to see **Use Keet Identicon**.
+
+**If you don't have a profile photo:**
+
+1. A tip next to **Profile** at the bottom of the screen says **An avatar that's unique to you! Come check out your Keet Identicon.**
+2. When you open **Profile**, a message explains that Keet changed your default avatar to the Keet Identicon because you don't have a profile photo yet.
+
+</Tab>
+</Tabs>
+
+Profiles that you create don't see the banner or the tips. On desktop, profiles that you restore or recover don't see them either.
 
 <Callout type="info">
 If you are experiencing further issues, please [submit a bug report](/technical-support-and-troubleshooting/submit-a-report) to the '**Bug Bandits**' group and our team will look into it.
