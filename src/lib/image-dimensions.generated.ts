@@ -309,8 +309,8 @@ export const imageDimensions = {
     "width": 1452
   },
   "/images/file-sharing-and-messages/deleting-files-and-messages/mobile/long-press-message-delete-3.jpg": {
-    "height": 1459,
-    "width": 713
+    "height": 852,
+    "width": 393
   },
   "/images/file-sharing-and-messages/deleting-files-and-messages/mobile/please-note-message-removal-permanent-4.jpg": {
     "height": 417,
@@ -1494,7 +1494,7 @@ export const imageDimensions = {
   },
   "/images/security-and-privacy/blocked-members/desktop/blocked-members-list.png": {
     "width": 1224,
-    "height": 810
+    "height": 808
   },
   "/images/security-and-privacy/blocked-members/desktop/unblock-confirmation.png": {
     "width": 1224,
@@ -1534,7 +1534,7 @@ export const imageDimensions = {
   },
   "/images/security-and-privacy/private-mode/desktop/profile-panel-toggle.png": {
     "width": 1224,
-    "height": 810
+    "height": 808
   },
   "/images/security-and-privacy/private-mode/mobile/masked-room.png": {
     "width": 393,
@@ -1546,7 +1546,7 @@ export const imageDimensions = {
   },
   "/images/security-and-privacy/private-mode/mobile/profile-toggle.png": {
     "width": 393,
-    "height": 1128
+    "height": 852
   },
   "/images/security-and-privacy/private-mode/mobile/turn-off-confirmation-modal.png": {
     "width": 393,
