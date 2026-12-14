@@ -596,10 +596,6 @@ export const imageDimensions = {
     "height": 561,
     "width": 540
   },
-  "/images/file-sharing-and-messages/notifications/mobile/chats-unread-badge.png": {
-    "width": 393,
-    "height": 852
-  },
   "/images/file-sharing-and-messages/notifications/mobile/device-settings-apps-keet-notifications-3.jpg": {
     "height": 1107,
     "width": 540
@@ -1053,10 +1049,6 @@ export const imageDimensions = {
     "height": 808
   },
   "/images/installation-and-setup/keet-identicon/mobile/avatar-menu.png": {
-    "width": 393,
-    "height": 852
-  },
-  "/images/installation-and-setup/keet-identicon/mobile/profile.png": {
     "width": 393,
     "height": 852
   },
