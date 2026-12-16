@@ -58,7 +58,11 @@ export const imageDimensions = {
   },
   "/images/file-sharing-and-messages/contact-book/alias/desktop/chat-with-alias.png": {
     "width": 1224,
-    "height": 810
+    "height": 808
+  },
+  "/images/file-sharing-and-messages/contact-book/alias/desktop/contacts-list-with-alias.png": {
+    "width": 1224,
+    "height": 808
   },
   "/images/file-sharing-and-messages/contact-book/alias/desktop/contacts-menu-add-remarks.png": {
     "width": 1224,
@@ -68,7 +72,19 @@ export const imageDimensions = {
     "width": 1224,
     "height": 808
   },
+  "/images/file-sharing-and-messages/contact-book/alias/desktop/remarks-dialog.png": {
+    "width": 1224,
+    "height": 808
+  },
+  "/images/file-sharing-and-messages/contact-book/alias/desktop/remarks-from-profile.png": {
+    "width": 1224,
+    "height": 808
+  },
   "/images/file-sharing-and-messages/contact-book/alias/mobile/alias-field.png": {
+    "width": 393,
+    "height": 852
+  },
+  "/images/file-sharing-and-messages/contact-book/alias/mobile/alias-from-profile.png": {
     "width": 393,
     "height": 852
   },
@@ -96,11 +112,19 @@ export const imageDimensions = {
     "width": 1224,
     "height": 808
   },
+  "/images/file-sharing-and-messages/contact-book/desktop/contact-profile.png": {
+    "width": 1224,
+    "height": 808
+  },
   "/images/file-sharing-and-messages/contact-book/desktop/contacts-list.png": {
     "width": 1224,
     "height": 808
   },
   "/images/file-sharing-and-messages/contact-book/desktop/delete-contact.png": {
+    "width": 1224,
+    "height": 808
+  },
+  "/images/file-sharing-and-messages/contact-book/desktop/new-contact-added.png": {
     "width": 1224,
     "height": 808
   },
@@ -128,11 +152,19 @@ export const imageDimensions = {
     "width": 393,
     "height": 852
   },
+  "/images/file-sharing-and-messages/contact-book/mobile/contact-profile.png": {
+    "width": 393,
+    "height": 852
+  },
   "/images/file-sharing-and-messages/contact-book/mobile/contacts-list.png": {
     "width": 393,
     "height": 852
   },
   "/images/file-sharing-and-messages/contact-book/mobile/delete-contact.png": {
+    "width": 393,
+    "height": 852
+  },
+  "/images/file-sharing-and-messages/contact-book/mobile/new-contact-added.png": {
     "width": 393,
     "height": 852
   },
@@ -248,41 +280,61 @@ export const imageDimensions = {
     "width": 393,
     "height": 852
   },
+  "/images/file-sharing-and-messages/deleting-files-and-messages/desktop/chat-list-preview.png": {
+    "width": 1224,
+    "height": 808
+  },
   "/images/file-sharing-and-messages/deleting-files-and-messages/desktop/clear-cache-6.png": {
     "width": 540,
     "height": 337
   },
+  "/images/file-sharing-and-messages/deleting-files-and-messages/desktop/deleted-message-not-shown.png": {
+    "width": 1224,
+    "height": 808
+  },
   "/images/file-sharing-and-messages/deleting-files-and-messages/desktop/please-note-message-removal-permanent-2.png": {
-    "width": 491,
-    "height": 269
+    "width": 1224,
+    "height": 808
+  },
+  "/images/file-sharing-and-messages/deleting-files-and-messages/desktop/reply-to-deleted-message.png": {
+    "width": 1224,
+    "height": 808
   },
   "/images/file-sharing-and-messages/deleting-files-and-messages/desktop/reupload-later-other-users-haven-8.png": {
     "width": 422,
     "height": 315
   },
   "/images/file-sharing-and-messages/deleting-files-and-messages/desktop/three-dots-next-message-delete.png": {
-    "width": 536,
-    "height": 274
+    "width": 1224,
+    "height": 808
   },
   "/images/file-sharing-and-messages/deleting-files-and-messages/desktop/will-prompted-confirm-file-removal-7.png": {
     "width": 514,
     "height": 310
+  },
+  "/images/file-sharing-and-messages/deleting-files-and-messages/mobile/chat-list-preview.png": {
+    "width": 393,
+    "height": 852
+  },
+  "/images/file-sharing-and-messages/deleting-files-and-messages/mobile/deleted-message-not-shown.png": {
+    "width": 393,
+    "height": 852
   },
   "/images/file-sharing-and-messages/deleting-files-and-messages/mobile/long-press-message-clear-cache-9.jpg": {
     "height": 1459,
     "width": 1452
   },
   "/images/file-sharing-and-messages/deleting-files-and-messages/mobile/long-press-message-delete-3.jpg": {
-    "height": 1459,
-    "width": 713
+    "height": 852,
+    "width": 393
   },
   "/images/file-sharing-and-messages/deleting-files-and-messages/mobile/please-note-message-removal-permanent-4.jpg": {
-    "height": 417,
-    "width": 713
+    "height": 852,
+    "width": 393
   },
-  "/images/file-sharing-and-messages/deleting-files-and-messages/mobile/removed-message-will-shown-chat-5.jpg": {
-    "height": 601,
-    "width": 702
+  "/images/file-sharing-and-messages/deleting-files-and-messages/mobile/reply-to-deleted-message.png": {
+    "width": 393,
+    "height": 852
   },
   "/images/file-sharing-and-messages/format-messages/desktop/formatting-toolbar.png": {
     "width": 1224,
@@ -340,6 +392,14 @@ export const imageDimensions = {
     "width": 393,
     "height": 852
   },
+  "/images/file-sharing-and-messages/link-previews/desktop/leaving-keet.png": {
+    "width": 1224,
+    "height": 808
+  },
+  "/images/file-sharing-and-messages/link-previews/desktop/link-not-safe.png": {
+    "width": 1224,
+    "height": 808
+  },
   "/images/file-sharing-and-messages/link-previews/desktop/preview-attached.png": {
     "width": 1224,
     "height": 810
@@ -347,6 +407,10 @@ export const imageDimensions = {
   "/images/file-sharing-and-messages/link-previews/desktop/preview-removed-edited.png": {
     "width": 1224,
     "height": 810
+  },
+  "/images/file-sharing-and-messages/link-previews/mobile/leaving-keet.png": {
+    "width": 393,
+    "height": 852
   },
   "/images/file-sharing-and-messages/link-previews/mobile/preview-attached.png": {
     "width": 393,
@@ -530,19 +594,31 @@ export const imageDimensions = {
   },
   "/images/file-sharing-and-messages/notifications/desktop/direct-messages-settings.png": {
     "width": 1224,
-    "height": 810
+    "height": 808
   },
   "/images/file-sharing-and-messages/notifications/desktop/group-messages-notify-me-about-menu.png": {
     "width": 1224,
-    "height": 810
+    "height": 808
+  },
+  "/images/file-sharing-and-messages/notifications/desktop/new-invite-banner.png": {
+    "width": 1224,
+    "height": 808
+  },
+  "/images/file-sharing-and-messages/notifications/desktop/new-invites-notify-me-about-menu.png": {
+    "width": 1224,
+    "height": 808
+  },
+  "/images/file-sharing-and-messages/notifications/desktop/new-invites-settings.png": {
+    "width": 1224,
+    "height": 808
   },
   "/images/file-sharing-and-messages/notifications/desktop/notifications-and-sounds.png": {
     "width": 1224,
-    "height": 810
+    "height": 808
   },
   "/images/file-sharing-and-messages/notifications/desktop/notifications-snoozed.png": {
     "width": 1224,
-    "height": 810
+    "height": 808
   },
   "/images/file-sharing-and-messages/notifications/ensure-keet-isn-restricted-device-7.png": {
     "width": 540,
@@ -569,6 +645,18 @@ export const imageDimensions = {
     "height": 852
   },
   "/images/file-sharing-and-messages/notifications/mobile/group-messages-settings.png": {
+    "width": 393,
+    "height": 852
+  },
+  "/images/file-sharing-and-messages/notifications/mobile/new-invite-banner.png": {
+    "width": 393,
+    "height": 852
+  },
+  "/images/file-sharing-and-messages/notifications/mobile/new-invites-notify-me-about-menu.png": {
+    "width": 393,
+    "height": 852
+  },
+  "/images/file-sharing-and-messages/notifications/mobile/new-invites-settings.png": {
     "width": 393,
     "height": 852
   },
@@ -860,6 +948,42 @@ export const imageDimensions = {
     "width": 1224,
     "height": 808
   },
+  "/images/file-sharing-and-messages/voice-messages/desktop/player-bar.png": {
+    "width": 1224,
+    "height": 808
+  },
+  "/images/file-sharing-and-messages/voice-messages/desktop/preview.png": {
+    "width": 1224,
+    "height": 808
+  },
+  "/images/file-sharing-and-messages/voice-messages/desktop/recording-locked.png": {
+    "width": 1224,
+    "height": 808
+  },
+  "/images/file-sharing-and-messages/voice-messages/desktop/recording.png": {
+    "width": 1224,
+    "height": 808
+  },
+  "/images/file-sharing-and-messages/voice-messages/desktop/sent.png": {
+    "width": 1224,
+    "height": 808
+  },
+  "/images/file-sharing-and-messages/voice-messages/mobile/preview.png": {
+    "width": 393,
+    "height": 852
+  },
+  "/images/file-sharing-and-messages/voice-messages/mobile/recording-locked.png": {
+    "width": 393,
+    "height": 852
+  },
+  "/images/file-sharing-and-messages/voice-messages/mobile/recording.png": {
+    "width": 393,
+    "height": 852
+  },
+  "/images/file-sharing-and-messages/voice-messages/mobile/sent.png": {
+    "width": 393,
+    "height": 852
+  },
   "/images/installation-and-setup/android-apk-migration/settings-share-keet-offline.png": {
     "width": 1080,
     "height": 1840
@@ -939,6 +1063,54 @@ export const imageDimensions = {
   "/images/installation-and-setup/invite-links/mobile-join-page.jpg": {
     "height": 975,
     "width": 360
+  },
+  "/images/installation-and-setup/keet-identicon/desktop/avatar-menu.png": {
+    "width": 1224,
+    "height": 808
+  },
+  "/images/installation-and-setup/keet-identicon/desktop/avatar-tip.png": {
+    "width": 1224,
+    "height": 808
+  },
+  "/images/installation-and-setup/keet-identicon/desktop/default-avatar-tip.png": {
+    "width": 1224,
+    "height": 808
+  },
+  "/images/installation-and-setup/keet-identicon/desktop/profile-tip.png": {
+    "width": 1224,
+    "height": 808
+  },
+  "/images/installation-and-setup/keet-identicon/desktop/promo-banner.png": {
+    "width": 1224,
+    "height": 808
+  },
+  "/images/installation-and-setup/keet-identicon/mobile/avatar-menu.png": {
+    "width": 393,
+    "height": 852
+  },
+  "/images/installation-and-setup/keet-identicon/mobile/avatar-tip.png": {
+    "width": 393,
+    "height": 852
+  },
+  "/images/installation-and-setup/keet-identicon/mobile/choose-photo.png": {
+    "width": 393,
+    "height": 852
+  },
+  "/images/installation-and-setup/keet-identicon/mobile/default-avatar-tip.png": {
+    "width": 393,
+    "height": 852
+  },
+  "/images/installation-and-setup/keet-identicon/mobile/profile-tip.png": {
+    "width": 393,
+    "height": 852
+  },
+  "/images/installation-and-setup/keet-identicon/mobile/profile.png": {
+    "width": 393,
+    "height": 852
+  },
+  "/images/installation-and-setup/keet-identicon/mobile/promo-banner.png": {
+    "width": 393,
+    "height": 852
   },
   "/images/installation-and-setup/keet-username/change-username.png": {
     "width": 820,
@@ -1057,6 +1229,14 @@ export const imageDimensions = {
     "height": 852
   },
   "/images/installation-and-setup/setup/mobile/welcome.png": {
+    "width": 393,
+    "height": 852
+  },
+  "/images/installation-and-setup/theme-and-zoom/desktop/theme.png": {
+    "width": 1224,
+    "height": 808
+  },
+  "/images/installation-and-setup/theme-and-zoom/mobile/theme.png": {
     "width": 393,
     "height": 852
   },
@@ -1364,6 +1544,10 @@ export const imageDimensions = {
     "width": 655,
     "height": 259
   },
+  "/images/keet-groups/leave-group/desktop/taking-longer-than-expected.png": {
+    "width": 1224,
+    "height": 808
+  },
   "/images/keet-groups/leave-group/group-want-leave-leave-group.jpg": {
     "height": 299,
     "width": 433
@@ -1378,7 +1562,7 @@ export const imageDimensions = {
   },
   "/images/security-and-privacy/blocked-members/desktop/blocked-members-list.png": {
     "width": 1224,
-    "height": 810
+    "height": 808
   },
   "/images/security-and-privacy/blocked-members/desktop/unblock-confirmation.png": {
     "width": 1224,
@@ -1418,7 +1602,7 @@ export const imageDimensions = {
   },
   "/images/security-and-privacy/private-mode/desktop/profile-panel-toggle.png": {
     "width": 1224,
-    "height": 810
+    "height": 808
   },
   "/images/security-and-privacy/private-mode/mobile/masked-room.png": {
     "width": 393,
@@ -1430,7 +1614,7 @@ export const imageDimensions = {
   },
   "/images/security-and-privacy/private-mode/mobile/profile-toggle.png": {
     "width": 393,
-    "height": 1128
+    "height": 852
   },
   "/images/security-and-privacy/private-mode/mobile/turn-off-confirmation-modal.png": {
     "width": 393,
@@ -1464,6 +1648,50 @@ export const imageDimensions = {
     "width": 490,
     "height": 275
   },
+  "/images/security-and-privacy/verify-identity/desktop/about-this-user.png": {
+    "width": 1224,
+    "height": 808
+  },
+  "/images/security-and-privacy/verify-identity/desktop/hidden-member-list.png": {
+    "width": 1224,
+    "height": 808
+  },
+  "/images/security-and-privacy/verify-identity/desktop/my-identity.png": {
+    "width": 1224,
+    "height": 808
+  },
+  "/images/security-and-privacy/verify-identity/desktop/permissions-view-profile.png": {
+    "width": 1224,
+    "height": 808
+  },
+  "/images/security-and-privacy/verify-identity/desktop/verify-user-identity.png": {
+    "width": 1224,
+    "height": 808
+  },
+  "/images/security-and-privacy/verify-identity/mobile/about-this-user.png": {
+    "width": 393,
+    "height": 852
+  },
+  "/images/security-and-privacy/verify-identity/mobile/hidden-member-list.png": {
+    "width": 393,
+    "height": 852
+  },
+  "/images/security-and-privacy/verify-identity/mobile/my-identity.png": {
+    "width": 393,
+    "height": 852
+  },
+  "/images/security-and-privacy/verify-identity/mobile/permissions-view-profile.png": {
+    "width": 393,
+    "height": 852
+  },
+  "/images/security-and-privacy/verify-identity/mobile/profile-info-icon.png": {
+    "width": 393,
+    "height": 852
+  },
+  "/images/security-and-privacy/verify-identity/mobile/verify-user-identity.png": {
+    "width": 393,
+    "height": 852
+  },
   "/images/security-and-privacy/wont-receive-dm-requests-blocked-2.png": {
     "width": 903,
     "height": 669
@@ -1475,6 +1703,22 @@ export const imageDimensions = {
   "/images/technical-support-and-troubleshooting/delete-profile/screenshot.png": {
     "width": 528,
     "height": 710
+  },
+  "/images/technical-support-and-troubleshooting/keet-app-issues/desktop/get-latest-version.png": {
+    "width": 1224,
+    "height": 808
+  },
+  "/images/technical-support-and-troubleshooting/keet-app-issues/desktop/incompatible-data-confirm.png": {
+    "width": 1224,
+    "height": 808
+  },
+  "/images/technical-support-and-troubleshooting/keet-app-issues/desktop/incompatible-data-get-started.png": {
+    "width": 1224,
+    "height": 808
+  },
+  "/images/technical-support-and-troubleshooting/keet-app-issues/desktop/incompatible-data.png": {
+    "width": 1224,
+    "height": 808
   },
   "/images/technical-support-and-troubleshooting/keet-app-issues/repair-group-its-options-scroll-2.jpg": {
     "height": 1328,
@@ -1624,17 +1868,13 @@ export const imageDimensions = {
     "width": 215,
     "height": 391
   },
-  "/images/technical-support-and-troubleshooting/submit-a-report/desktop/profile-avatar.png": {
-    "width": 470,
-    "height": 380
+  "/images/technical-support-and-troubleshooting/submit-a-report/desktop/profile-panel-bottom.png": {
+    "width": 1224,
+    "height": 808
   },
-  "/images/technical-support-and-troubleshooting/submit-a-report/desktop/profile-sidebar-error-log.png": {
-    "width": 212,
-    "height": 394
-  },
-  "/images/technical-support-and-troubleshooting/submit-a-report/desktop/profile-sidebar-software.png": {
-    "width": 480,
-    "height": 258
+  "/images/technical-support-and-troubleshooting/submit-a-report/desktop/profile-panel.png": {
+    "width": 1224,
+    "height": 808
   },
   "/images/technical-support-and-troubleshooting/submit-a-report/desktop/software-version.png": {
     "width": 461,
@@ -1679,10 +1919,6 @@ export const imageDimensions = {
   "/images/technical-support-and-troubleshooting/submit-a-report/windows/developer-tools-console.png": {
     "width": 784,
     "height": 210
-  },
-  "/images/technical-support-and-troubleshooting/submit-a-report/windows/profile-avatar.png": {
-    "width": 1224,
-    "height": 808
   },
   "/images/technical-support-and-troubleshooting/video-issues/desktop/macos-camera-permission.png": {
     "width": 966,
