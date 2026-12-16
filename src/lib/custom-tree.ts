@@ -106,7 +106,7 @@ export const customTree: Node[] = [
       url: '/voice-and-video-calls',
     },
     children: [
-      { type: 'page', name: 'Voice calls 📞', url: '/voice-and-video-calls/voice-calls' },
+      { type: 'page', name: 'Voice Calls 📞', url: '/voice-and-video-calls/voice-calls' },
       {
         type: 'page',
         name: 'Video Calls & Share Screen 🎬',
