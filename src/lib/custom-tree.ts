@@ -42,7 +42,7 @@ export const customTree: Node[] = [
       { type: 'page', name: 'Group Member Roles 🥷', url: '/keet-groups/group-member-roles' },
       { type: 'page', name: 'Group Moderation ⚖️', url: '/keet-groups/group-moderation' },
       { type: 'page', name: 'Admin Responsibilities 👑', url: '/keet-groups/admin-responsibilities' },
-      { type: 'page', name: 'Leave Group🚪', url: '/keet-groups/leave-group' },
+      { type: 'page', name: 'Leave Group 🚪', url: '/keet-groups/leave-group' },
     ],
   },
   {
