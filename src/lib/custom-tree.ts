@@ -26,6 +26,7 @@ export const customTree: Node[] = [
       { type: 'page', name: 'Link Devices', url: '/installation-and-setup/link-devices' },
       { type: 'page', name: 'Keet Username', url: '/installation-and-setup/keet-username' },
       { type: 'page', name: 'Keet Identicon', url: '/installation-and-setup/keet-identicon' },
+      { type: 'page', name: 'Theme and Zoom', url: '/installation-and-setup/theme-and-zoom' },
       { type: 'page', name: 'Moving to the New Android APK Build', url: '/installation-and-setup/android-apk-migration' },
     ],
   },

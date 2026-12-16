@@ -392,6 +392,14 @@ export const imageDimensions = {
     "width": 393,
     "height": 852
   },
+  "/images/file-sharing-and-messages/link-previews/desktop/leaving-keet.png": {
+    "width": 1224,
+    "height": 808
+  },
+  "/images/file-sharing-and-messages/link-previews/desktop/link-not-safe.png": {
+    "width": 1224,
+    "height": 808
+  },
   "/images/file-sharing-and-messages/link-previews/desktop/preview-attached.png": {
     "width": 1224,
     "height": 810
@@ -399,6 +407,10 @@ export const imageDimensions = {
   "/images/file-sharing-and-messages/link-previews/desktop/preview-removed-edited.png": {
     "width": 1224,
     "height": 810
+  },
+  "/images/file-sharing-and-messages/link-previews/mobile/leaving-keet.png": {
+    "width": 393,
+    "height": 852
   },
   "/images/file-sharing-and-messages/link-previews/mobile/preview-attached.png": {
     "width": 393,
@@ -1217,6 +1229,14 @@ export const imageDimensions = {
     "height": 852
   },
   "/images/installation-and-setup/setup/mobile/welcome.png": {
+    "width": 393,
+    "height": 852
+  },
+  "/images/installation-and-setup/theme-and-zoom/desktop/theme.png": {
+    "width": 1224,
+    "height": 808
+  },
+  "/images/installation-and-setup/theme-and-zoom/mobile/theme.png": {
     "width": 393,
     "height": 852
   },

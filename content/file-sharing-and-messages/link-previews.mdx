@@ -1,6 +1,6 @@
 ---
 title: "Link Previews 🔗"
-description: "Send a link right away and Keet adds its preview to your message a moment later. You can remove a preview from your own messages at any time."
+description: "Send a link right away and Keet adds its preview to your message a moment later. You can remove a preview from your own messages at any time. Keet checks with you before it opens a link from someone else."
 docType: faq
 schemaType: TechArticle
 ---
@@ -55,12 +55,69 @@ You can't remove a preview from someone else's message.
 
 ## How many previews can a message show?
 
+<Tabs items={["Desktop", "Mobile"]}>
+<Tab value="Desktop">
+
+A message shows one link preview: the one for the first link that has a preview. If you send more links in the same message, the rest stay as plain links. They still work as normal.
+
+</Tab>
+<Tab value="Mobile">
+
 A message shows up to five link previews. If you send more links than that in one message, the rest stay as plain links.
+
+</Tab>
+</Tabs>
 
 ## Why didn't my link get a preview?
 
 * The website doesn't offer a preview, or Keet couldn't reach it in time.
 * You dismissed the preview in the message box before sending.
+* On desktop, another link in the message already has the preview. Keet previews only the first link that has one.
 * Attachments are turned off in the group.
 
 In each case the link still works as normal.
+
+## What happens when I open a link from a chat?
+
+When you select a link that someone else sent, Keet asks before it opens the link in your browser. Links in your own messages and Keet invite links open right away.
+
+<Tabs items={["Desktop", "Mobile"]}>
+<Tab value="Desktop">
+
+**Leaving Keet?** shows the full link, so you can check where it goes:
+
+* Select **Continue** to open the link in your browser.
+* Select **Cancel** to stay in Keet.
+* To copy the link instead, point to it and select the copy button.
+
+![Leaving Keet? shows the full link, Don't remind me again, Cancel, and Continue.](/images/file-sharing-and-messages/link-previews/desktop/leaving-keet.png "Link Previews 🔗 · Desktop")
+
+</Tab>
+<Tab value="Mobile">
+
+**Leaving Keet?** shows the full link, so you can check where it goes:
+
+* Tap the link to open it in your browser.
+* Tap **Go back to Keet** to stay in Keet.
+
+![Leaving Keet? shows the full link, Don't remind me again, and Go back to Keet.](/images/file-sharing-and-messages/link-previews/mobile/leaving-keet.png "Link Previews 🔗 · Mobile")
+
+</Tab>
+</Tabs>
+
+If you don't want to see this message again, select **Don't remind me again** before you open the link. On desktop, you can turn the message back on in **Profile** > **Settings** > **Privacy and Security** > **Enable link confirmation**. On mobile, there's no setting to turn it back on.
+
+### What if a link leads somewhere else?
+
+Sometimes the text of a link doesn't match the address it opens. Keet then warns you every time, even if you selected **Don't remind me again**. You see **This link may not be safe.** and the address the link really leads to.
+
+* Select **Go back to Keet** to stay in Keet. This is the safe choice.
+* Select **Visit anyway** only if you trust the address that Keet shows.
+
+On desktop, Keet also warns you about a web address that uses letters from another alphabet to look like a familiar one. For example, `kеet.io` with a Cyrillic `е` looks like `keet.io`, but it leads to a different website.
+
+![This link may not be safe. shows the address the link really leads to, Visit anyway, and Go back to Keet.](/images/file-sharing-and-messages/link-previews/desktop/link-not-safe.png "Link Previews 🔗 · Desktop")
+
+<Callout type="warn">
+Check the address carefully before you open a link that Keet warns you about. A link that looks like one website but leads to another is a common way to steal passwords or recovery phrases.
+</Callout>
